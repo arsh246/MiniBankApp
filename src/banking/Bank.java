@@ -47,9 +47,9 @@ public class Bank {
                     System.out.print("Exiting ");
                     System.exit(0);
                 }
-                default -> {
+                default ->
                     System.out.println("Invalid choice");
-                }
+
 
                 }
             }catch (Exception e){
